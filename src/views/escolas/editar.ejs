@@ -1,0 +1,34 @@
+<%- include('../partials/header', {title: "Editar escola"}) %>
+
+<body>
+    <%- include('../partials/navbar', {active: 1, page: "logado"}) %>
+
+    <main class="content-center h-screen">
+        <div class="form-container manage">
+            <h1>Editar Escola</h1>
+            <form action="/escolas/<%= id %>/editar" method="post">
+                <div class="inputs">
+                    <div class="input">
+                        <input type="text" name="nome" placeholder=" " value="<%= nome %>">
+                        <label for="nome">Nome da escola</label>
+                    </div>
+                    <div class="input">
+                        <input type="text" name="endereco" placeholder=" " value="<%= endereco %>">
+                        <label for="endereco">Endereço completo</label>
+                    </div>
+                    <div class="input">
+                        <input type="text" name="diretor" placeholder=" " value="<%= diretor %>">
+                        <label for="diretor">Nome do diretor</label>
+                    </div>
+                    <div class="input">
+                        <input type="text" name="telefone" placeholder=" " value="<%= telefone %>">
+                        <label for="telefone">Telefone</label>
+                    </div>
+                </div>
+                <div class="buttons">
+                    <button class="btn-primary">Salvar alterações</button>
+                </div>
+            </form>
+        </div>
+    </main>
+</body>

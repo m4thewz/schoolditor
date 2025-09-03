@@ -1,0 +1,32 @@
+<%- include('partials/header', {title: "Criar conta"}) %>
+
+<body class="bg-blue content-center h-screen">
+    <div class="form-container">
+        <h1>Criar uma conta</h1>
+        <form action="/registrar" method="post">
+            <div class="inputs">
+                <div class="input">
+                    <input type="text" name="nome" placeholder=" ">
+                    <label for="nome">Nome</label>
+                </div>
+                <div class="input">
+                    <input type="text" name="email" placeholder=" ">
+                    <label for="email">Email</label>
+                </div>
+                <div class="input">
+                    <input type="password" name="senha" placeholder=" ">
+                    <label for="senha">Senha</label>
+                </div>
+                <div class="input">
+                    <input type="password" name="confirmarSenha" placeholder=" ">
+                    <label for="confirmarSenha">Confirmar senha</label>
+                </div>
+            </div>
+            <div class="buttons">
+                <button class="btn-secondary"><img src="./assets/google.svg" alt="google icon">Continuar com
+                    google</button>
+                <button class="btn-primary" type="submit">Criar conta</button>
+            </div>
+        </form>
+    </div>
+</body>

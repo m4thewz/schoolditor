@@ -1,0 +1,34 @@
+<%- include('../partials/header', {title: "Registrar aluno"}) %>
+
+<body>
+    <%- include('../partials/navbar', {active: 1, page: "logado"}) %>
+
+    <main class="content-center h-screen">
+        <div class="form-container manage">
+            <h1>Registrar Aluno</h1>
+            <form action="/escolas/<%= escola_id %>/alunos/registrar" method="post">
+                <div class="inputs">
+                    <div class="input">
+                        <input type="text" name="nome" placeholder="Digite o nome do aluno">
+                        <label for="nome">Nome completo</label>
+                    </div>
+                    <div class="input">
+                        <input type="email" name="email" placeholder="Digite o email do aluno">
+                        <label for="email">Email</label>
+                    </div>
+                    <div class="input">
+                        <input type="text" name="prontuario" placeholder="Digite o prontuário do aluno">
+                        <label for="prontuario">Prontuário</label>
+                    </div>
+                    <div class="input">
+                        <input type="text" name="cpf" placeholder="Digite o CPF do aluno">
+                        <label for="cpf">CPF</label>
+                    </div>
+                </div>
+                <div class="buttons">
+                    <button class="btn-primary">Registrar aluno</button>
+                </div>
+            </form>
+        </div>
+    </main>
+</body>
